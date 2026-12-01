@@ -16,7 +16,6 @@
 
 <img src="https://img.shields.io/badge/Status-Completed-2ECC71?style=flat-square" alt="status">
 
-**[🔗 Live Demo](#)**
 
 </div>
 
@@ -38,7 +37,6 @@ Delivered as a complete ASP.NET Core MVC application with a Code-First database,
 - [AI Assistant](#ai-assistant)
 - [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
-- [Team](#team)
 
 ## Features
 
