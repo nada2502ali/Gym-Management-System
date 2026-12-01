@@ -129,8 +129,8 @@ A chat assistant is built into the Member Portal. It reads relevant data from th
 **Requirements:** .NET SDK · SQL Server · SSMS · Visual Studio or VS Code · Git
 
 ```bash
-git clone https://github.com/mohamedxk9tb/IronCore-Gym-Management-System.git
-cd IronCore-Gym-Management-System
+git clone https://github.com/nada2502ali/Gym-Management-System.get
+cd Gym-Management-System
 dotnet restore
 dotnet run
 ```
