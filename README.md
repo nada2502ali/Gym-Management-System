@@ -150,14 +150,6 @@ GymMvc/
 └── appsettings.json
 ```
 
-## Team
-
-| Member | Responsibility |
-|---|---|
-| [Mohamed Kotb](https://github.com/mohamedxk9tb) | Team Lead — core system, shared UI, database integration, Identity & member features |
-| [Marwan Abulazm](https://github.com/MarwanAbulazm) | Membership, plans, subscriptions & payments |
-| [Ziad Salah](https://github.com/z0800salah-stack) | Trainers, classes, booking, attendance & AI |
-
 ---
 
 <div align="center">
